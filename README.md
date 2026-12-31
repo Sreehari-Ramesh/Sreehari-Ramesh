@@ -4,7 +4,7 @@
 
 I build AI agents, retrieval systems and the backends that run them, and I take them from prototype to production. I have worked in AI since 2023, after a Master's in Physics.
 
-[Portfolio](https://sreehari-ramesh.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/sreehari-ramesh-25b636224/) · [Email](mailto:sreehariramesh14581@gmail.com)
+[Portfolio](https://sreehari-ramesh.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/sreehari-ramesh-25b636224/) · [X](https://x.com/SreehariRamesh0) · [Email](mailto:sreehariramesh14581@gmail.com)
 
 ## Selected projects
 
