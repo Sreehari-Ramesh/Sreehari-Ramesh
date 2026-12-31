@@ -4,8 +4,6 @@
 
 I build AI agents, retrieval systems and the backends that run them, and I take them from prototype to production. I have worked in AI since 2023, after a Master's in Physics.
 
-[Portfolio](https://sreehari-ramesh.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/sreehari-ramesh-25b636224/) · [X](https://x.com/SreehariRamesh0) · [Email](mailto:sreehariramesh14581@gmail.com)
-
 ## Selected projects
 
 | Project | What it does | Built with |
@@ -30,3 +28,10 @@ At White Paper Alliance, Dubai (2025–2026):
 - **Models:** OpenAI, Azure OpenAI, Claude, Ollama, Hugging Face
 - **Backend:** Python, TypeScript, SQL, FastAPI
 - **Infrastructure:** Docker, Kubernetes, Azure, Linux
+
+## Connect
+
+[![Portfolio](https://img.shields.io/badge/sreehari--ramesh.github.io-0A0A0A?style=flat-square&logo=googlechrome&logoColor=white)](https://sreehari-ramesh.github.io/portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-sreehari--ramesh-2867B2?style=flat-square)](https://www.linkedin.com/in/sreehari-ramesh-25b636224/)
+[![X](https://img.shields.io/badge/@SreehariRamesh0-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/SreehariRamesh0)
+[![Email](https://img.shields.io/badge/sreehariramesh14581@gmail.com-C5543D?style=flat-square&logo=gmail&logoColor=white)](mailto:sreehariramesh14581@gmail.com)
