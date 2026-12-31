@@ -1,4 +1,4 @@
-# Sreehari Ramesh
+# Hey, I'm Sreehari Ramesh
 
 **AI/ML Engineer at Cyber Core Technology, Abu Dhabi**
 
